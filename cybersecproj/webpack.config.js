@@ -1,0 +1,13 @@
+const path = require('path');
+
+module.exports = {
+  // ...existing config...
+  resolve: {
+    // ...existing resolve config...
+    fallback: {
+      // ...other fallbacks...
+      url: false
+    }
+  }
+  // ...existing config...
+};
